@@ -1,0 +1,29 @@
+# Altium Designer temporary and cache files
+*.Bak
+*.Bkp
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.Rep
+*.Log
+*.Tmp
+*.Dmp
+*.Cache
+*.History/
+*.Generated/
+*.PrjPcb.Structure
+*.SchLibPreview
+*.PcbLibPreview
+*.IntLib
+*.DsnWrk
+*.Ldb
+*.PcbDoc.Tmp
+*.SchDoc.Tmp
+*.zip
+*.Garbage/
+*.Recovery/
+
+# Other common ignores
+*.log
+Thumbs.db
+.DS_Store
